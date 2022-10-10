@@ -887,3 +887,171 @@ N/A
 Citrix ADC, Gateway, and SD-WAN WANOP
 
 ***
+## Cisco CVE-2021-1497 CVSS 3.0: 9.8 (Critical)
+### Vulnerability Description
+Multiple vulnerabilities in the web-based management interface of Cisco HyperFlex HX could allow an unauthenticated, remote malicious actor to perform a command injection against an affected device. For more information about these vulnerabilities, see the Technical details section of this advisory.
+### Recommended Mitigations
+•	Apply Cisco software updates.
+Detection Methods
+•	Look at the Snort Rules provided by Cisco.
+### Vulnerable Technologies and Versions
+Cisco Hyperflex Hx Data Platform 4.0(2A)
+
+***
+## Buffalo CVE-2021-20090 CVSS 3.0: 9.8 (Critical)
+### Vulnerability Description
+A path traversal vulnerability in the web interfaces of Buffalo WSR-2533DHPL2 firmware version <= 1.02 and WSR-2533DHP3 firmware version <= 1.24 could allow unauthenticated remote malicious actors to bypass authentication.
+### Recommended Mitigations
+•	Update firmware to latest available version. 
+### Detection Methods
+•	N/A
+### Vulnerable Technologies and Versions
+Buffalo Wsr-2533Dhpl2-Bk Firmware
+Buffalo Wsr-2533Dhp3-Bk Firmware
+
+***
+## Atlassian CVE-2021-26084 CVSS 3.0: 9.8 (Critical)
+### Vulnerability Description
+In affected versions of Confluence Server and Data Center, an OGNL injection vulnerability exists that would allow an unauthenticated malicious actor to execute arbitrary code on a Confluence Server or Data Center instance. The affected versions are before version 6.13.23 and from version 6.14.0 before 7.4.11, version 7.5.0 before 7.11.6, and version 7.12.0 before 7.12.5.
+### Recommended Mitigations
+•	Update confluence version to 6.13.23, 7.4.11, 7.11.6, 7.12.5, and 7.13.0.
+•	Avoid using end-of-life devices.
+•	Use Intrusion Detection Systems (IDS).
+### Detection Methods
+N/A
+### Vulnerable Technologies and Versions
+Atlassian Confluence
+Atlassian Confluence Server
+Atlassian Data Center
+Atlassian Jira Data Center
+
+***
+## Hikvision CVE-2021-36260 CVSS 3.0: 9.8 (Critical)
+### Vulnerability Description
+This vulnerability has been modified since it was last analyzed by NVD. It is awaiting reanalysis, which may result in further changes to the information provided. A command injection vulnerability exists in the web server of some Hikvision products. Due to the insufficient input validation, a malicious actor can exploit the vulnerability to launch a command injection by sending some messages with malicious commands.
+### Recommended Mitigations
+•	Apply the latest firmware updates.
+### Detection Methods
+N/A
+### Vulnerable Technologies and Versions
+Various Hikvision Firmware to include Ds, Ids, and Ptz
+### References
+https://www.cisa.gov/uscert/ncas/current-activity/2021/09/28/rce-vulnerability-hikvision-cameras-cve-2021-36260
+
+***
+## Sitecore CVE-2021-42237 CVSS 3.0: 9.8 (Critical)
+### Vulnerability Description
+Sitecore XP 7.5 Initial Release to Sitecore XP 8.2 Update-7 is vulnerable to an insecure deserialization attack where it is possible to achieve remote command execution on the machine. No authentication or special configuration is required to exploit this vulnerability.
+### Recommended Mitigations
+•	Update to latest version.
+•	Delete the Report.ashx file from /sitecore/shell/ClientBin/Reporting/Report.ashx.
+### Detection Methods
+•	N/A
+### Vulnerable Technologies and Versions
+Sitecore Experience Platform 7.5, 7.5 Update 1, and 7.5 Update 2
+Sitecore Experience Platform 8.0, 8.0 Service Pack 1, and 8.0 Update 1-Update 7
+Sitecore Experience Platform 8.0 Service Pack 1
+Sitecore Experience Platform 8.1, and  Update 1-Update 3
+Sitecore Experience Platform 8.2, and Update 1-Update 7
+
+***
+## F5 CVE-2022-1388 CVSS 3.0: 9.8 (Critical)
+### Vulnerability Description
+This vulnerability has been modified since it was last analyzed by NVD. It is awaiting reanalysis, which may result in further changes to the information provided. On F5 BIG-IP 16.1.x versions prior to 16.1.2.2, 15.1.x versions prior to 15.1.5.1, 14.1.x versions prior to 14.1.4.6, 13.1.x versions prior to 13.1.5, and all 12.1.x and 11.6.x versions, undisclosed requests may bypass iControl REST authentication. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
+### Recommended Mitigations
+•	Block iControl REST access through the self IP address.
+•	Block iControl REST access through the management interface.
+•	Modify the BIG-IP httpd configuration.
+### Detection Methods
+N/A
+### Vulnerable Technologies and Versions
+Big IP versions:
+* 16.1.0-16.1.2
+* 15.1.0-15.1.5
+* 14.1.0-14.1.4
+* 13.1.0-13.1.4
+* 12.1.0-12.1.6
+* 11.6.1-11.6.5
+
+***
+## Apache CVE-2022-24112 CVSS 3.0: 9.8 (Critical)
+### Vulnerability Description
+A malicious actor can abuse the batch-requests plugin to send requests to bypass the IP restriction of Admin API. A default configuration of Apache APISIX (with default API key) is vulnerable to remote code execution. When the admin key was changed or the port of Admin API was changed to a port different from the data panel, the impact is lower. But there is still a risk to bypass the IP restriction of Apache APISIX's data panel. There is a check in the batch-requests plugin which overrides the client IP with its real remote IP. But due to a bug in the code, this check can be bypassed.
+### Recommended Mitigations
+•	In affected versions of Apache APISIX, you can avoid this risk by explicitly commenting out batch-requests in the conf/config.yaml and conf/config-default.yaml files and restarting Apache APISIX.
+•	Update to 2.10.4 or 2.12.1.
+### Detection Methods
+N/A
+### Vulnerable Technologies and Versions
+Apache APISIX between 1.3 and 2.12.1 (excluding 2.12.1)
+LTS versions of Apache APISIX between 2.10.0 and 2.10.4
+
+***
+## ZOHO CVE-2021-40539 CVSS 3.0: 9.8 (Critical)
+### Vulnerability Description
+Zoho ManageEngine ADSelfService Plus version 6113 and prior is vulnerable to REST API authentication bypass with resultant remote code execution.
+### Recommended Mitigations
+•	Upgrade to latest version.
+### Detection Methods
+•	Run ManageEngine’s detection tool.
+•	Check for specific files and logs.
+### Vulnerable Technologies and Versions
+Zoho Corp ManageEngine ADSelfService Plus
+
+***
+## Microsoft CVE-2021-26857 CVSS 3.0: 7.8 (High)
+### Vulnerability Description
+Microsoft Exchange Server remote code execution vulnerability. This CVE ID differs from CVE-2021-26412, CVE-2021-26854, CVE-2021-26855, CVE-2021-26858, CVE-2021-27065, and CVE-2021-27078.
+### Recommended Mitigations
+•	Update to support latest version.
+•	Install Microsoft security patch.
+•	Use Microsoft Exchange On-Premises Mitigation Tool.
+### Detection Methods
+•	Run Exchange script: https://github.com/microsoft/CSS-Exchange/tree/main/Security.
+•	Hashes can be found here: https://www.microsoft.com/security/blog/2021/03/02/hafnium-targeting-exchange-servers/#scan-log.
+### Vulnerable Technologies and Versions
+Microsoft Exchange Servers
+
+***
+## Microsoft CVE-2021-26858 CVSS 3.0: 7.8 (High)
+### Vulnerability Description
+Microsoft Exchange Server remote code execution vulnerability. This CVE ID differs from CVE-2021-26412, CVE-2021-26854, CVE-2021-26855, CVE-2021-26858, CVE-2021-27065, and CVE-2021-27078.
+### Recommended Mitigations
+•	Update to support latest version.
+•	Install Microsoft security patch.
+•	Use Microsoft Exchange On-Premises Mitigation Tool.
+### Detection Methods
+•	Run Exchange script: https://github.com/microsoft/CSS-Exchange/tree/main/Security.
+•	Hashes can be found here:  https://www.microsoft.com/security/blog/2021/03/02/hafnium-targeting-exchange-servers/#scan-log.
+### Vulnerable Technologies and Versions
+Microsoft Exchange Servers
+
+***
+## Microsoft CVE-2021-27065 CVSS 3.0: 7.8 (High)
+### Vulnerability Description
+Microsoft Exchange Server remote code execution vulnerability. This CVE ID differs from CVE-2021-26412, CVE-2021-26854, CVE-2021-26855, CVE-2021-26858, CVE-2021-27065, and CVE-2021-27078.
+### Recommended Mitigations
+•	Update to support latest version.
+•	Install Microsoft security patch.
+•	Use Microsoft Exchange On-Premises Mitigation Tool.
+### Detection Methods
+•	Run Exchange script: https://github.com/microsoft/CSS-Exchange/tree/main/Security.
+•	Hashes can be found here: https://www.microsoft.com/security/blog/2021/03/02/hafnium-targeting-exchange-servers/#scan-log.
+### Vulnerable Technologies and Versions
+Microsoft Exchange Servers
+### References
+https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2021-27065
+
+***
+## Apache CVE-2021-41773 CVSS 3.0: 7.5 (High)
+### Vulnerability Description
+This vulnerability has been modified since it was last analyzed by NVD. It is awaiting reanalysis, which may result in further changes to the information provided. A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. A malicious actor could use a path traversal attack to map URLs to files outside the directories configured by Alias-like directives. If files outside of these directories are not protected by the usual default configuration "require all denied," these requests can succeed. Enabling CGI scripts for these aliased paths could allow for remote code execution. This issue is known to be exploited in the wild. This issue only affects Apache 2.4.49 and not earlier versions. The fix in Apache HTTP Server 2.4.50 is incomplete (see CVE-2021-42013).
+### Recommended Mitigations
+•	Apply update or patch.
+### Detection Methods
+•	Commercially available scanners can detect CVE.
+### Vulnerable Technologies and Versions
+Apache HTTP Server 2.4.49 and 2.4.50
+Fedoraproject Fedora 34 and 35
+Oracle Instantis Enterprise Track 17.1-17.3
+Netapp Cloud Backup
